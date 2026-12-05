@@ -57,10 +57,10 @@ durante a execução do sistema.
 ## Telas de execução
 
 ### Menu principal
-!\(Menu\)(prints/menu.png)
+![Menu](prints/menu.png.png)
 
 ### Estoque de produtos
-!\(Estoque\)(prints/estoque.png)
+![Estoque](prints/estoque.png.png)
 
 ### Realização de venda
-!\(Venda\)(prints/venda.png)
+![Venda](prints/venda.png.png)
