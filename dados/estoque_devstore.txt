@@ -1,0 +1,4 @@
+99;Camiseta;100.0;30;VESTUARIO;G;Preto;0.0;Algodão
+5;Moletom;200.0;28;VESTUARIO;G;Preto;20.0;Nao informado
+10;Teclado;150.0;20;ELETRONICO;12;Nao informada
+100;Televisao;1000.0;10;ELETRONICO;12;Bivolt
