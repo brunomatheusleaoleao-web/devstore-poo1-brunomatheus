@@ -53,3 +53,14 @@ dados/estoque_devstore.txt.
 
 As posições do galpão são mantidas em memória
 durante a execução do sistema.
+
+## Telas de execução
+
+### Menu principal
+!\(Menu\)(prints/menu.png)
+
+### Estoque de produtos
+!\(Estoque\)(prints/estoque.png)
+
+### Realização de venda
+!\(Venda\)(prints/venda.png)
